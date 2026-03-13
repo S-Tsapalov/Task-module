@@ -1,0 +1,11 @@
+task_site/
+├── app.py                 # Основное Flask приложение
+├── tasks.json             # Файл с данными задач
+├── templates/
+│   └── index.html         # Главная страница с виджетом
+├── static/
+│   ├── css/
+│   │   └── style.css      # Стили
+│   └── js/
+│       └── task_widget.js  # JavaScript для виджета
+└── requirements.txt       # Зависимости Python

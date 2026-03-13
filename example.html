@@ -1,0 +1,23 @@
+<!-- Вставьте этот код в любую страницу вашего сайта -->
+
+<!-- Способ 1: Через include (если используете шаблонизатор) -->
+{% include 'task_widget.html' %}
+
+<!-- Способ 2: Через JavaScript -->
+<div id="my-tasks"></div>
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        initTaskWidget('my-tasks');
+    });
+</script>
+
+<!-- Способ 3: Прямая вставка HTML -->
+<div class="task-widget">
+    <div class="task-widget-header">
+        <h3>📋 Мои задачи</h3>
+        <button onclick="refreshWidget()">🔄</button>
+    </div>
+    <div id="widgetTaskList">
+        <!-- Задачи загружаются через JS -->
+    </div>
+</div>
